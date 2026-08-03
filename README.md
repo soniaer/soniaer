@@ -4,7 +4,7 @@ I specialize in embedded systems, IoT connectivity, and companion applications f
 
 ## Expertise
 
-* Embedded Firmware Development (C/C++, RTOS, Bare Metal)
+* Embedded Firmware Development (C/C++, RTOS)
 * Custom Hardware Design (Schematic, PCB & PCBA)
 * PCBA Prototype Development & Hardware Bring-up
 * BLE (Bluetooth Low Energy) & Wi-Fi Connectivity
@@ -23,7 +23,7 @@ I specialize in embedded systems, IoT connectivity, and companion applications f
 * Device provisioning, configuration, monitoring, and firmware updates
 * Cloud connectivity using MQTT, HTTP, TCP/IP, and REST APIs
 
-> **Note:** I develop mobile applications and web interfaces specifically for embedded and IoT devices. I do **not** provide general-purpose commercial mobile app or website development.
+> **Note:** I develop mobile applications and web interfaces specifically for embedded and IoT devices. 
 
 ## Services
 
@@ -34,5 +34,6 @@ I specialize in embedded systems, IoT connectivity, and companion applications f
 * IoT web dashboards
 * Hardware + firmware development
 * End-to-end embedded and IoT solutions
-
+* Shipping to your Country
+  
 From a single firmware module to a complete connected embedded system, I deliver reliable, scalable, and production-ready solutions.
