@@ -7,7 +7,7 @@ I specialize in embedded systems, IoT connectivity, and companion applications f
 * Embedded Firmware Development (C/C++, RTOS)
 * Custom Hardware Design (Schematic, PCB & PCBA)
 * PCBA Prototype Development & Hardware Bring-up
-* BLE (Bluetooth Low Energy) & Wi-Fi Connectivity
+* BLE (Bluetooth Low Energy) & Wi-Fi Connectivity ( Medical Devices / Sensors Integration )
 * IoT Device Development
 * Sensor & Peripheral Integration
 * Device Driver Development
